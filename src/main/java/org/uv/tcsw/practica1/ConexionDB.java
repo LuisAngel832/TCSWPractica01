@@ -13,7 +13,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author shtven
+ * @author luisg
  */
 public class ConexionDB {
     private static ConexionDB db = null;
@@ -25,8 +25,8 @@ public class ConexionDB {
     }
     
     private String url = "jdbc:postgresql://localhost:5432/practica1";
-    private String usr = "shtven";
-    private String pwd = "gdemg12344";
+    private String usr = "luis";
+    private String pwd = "11226909";
     
     private Connection con=null;
     

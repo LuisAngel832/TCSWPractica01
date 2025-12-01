@@ -9,7 +9,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author shtven
+ * @author luisg
  */
 public class Ejemplo {
     private int a;

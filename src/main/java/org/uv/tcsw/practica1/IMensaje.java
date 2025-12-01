@@ -6,7 +6,7 @@ package org.uv.tcsw.practica1;
 
 /**
  *
- * @author shtven
+ * @author luisg
  */
 public interface IMensaje {
     public void imprimir();
